@@ -1,0 +1,97 @@
+METHOD 1: Using phpMyAdmin (Easiest)
+1️⃣ Start XAMPP
+
+Open XAMPP Control Panel
+
+Click Start sa:
+
+✅ Apache
+
+✅ MySQL
+
+If dili green → dili pa running.
+
+2️⃣ Open phpMyAdmin
+
+Sa browser, type:
+
+http://localhost/phpmyadmin/
+
+Enter.
+
+Makita nimo ang database dashboard.
+
+3️⃣ Create Database
+
+Click New (left side)
+
+Sa “Database name” type:
+
+user_system
+
+Click Create
+
+✔ Done. Database created.
+
+4️⃣ Create Table
+
+Click ang database name user_system
+
+Then:
+
+Click Create table
+
+Table name:
+
+users
+
+Number of columns:
+
+5
+
+Click Create
+
+5️⃣ Setup Columns
+
+Fill exactly like this:
+
+Name	Type	Length	Extra
+id	INT	11	AUTO_INCREMENT
+username	VARCHAR	100	—
+email	VARCHAR	150	—
+password	VARCHAR	255	—
+created_at	TIMESTAMP	—	—
+
+Important:
+
+Click PRIMARY sa id
+
+Check A_I (Auto Increment) sa id
+
+Then click Save
+
+✔ Table created.
+
+✅ METHOD 2: Using SQL (Mas paspas)
+
+Sa phpMyAdmin:
+
+Click SQL tab
+
+Paste this:
+
+CREATE DATABASE user_system;
+
+USE user_system;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL UNIQUE,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+Click Go
+
+✔ Human.
